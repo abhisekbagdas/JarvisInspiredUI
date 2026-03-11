@@ -115,7 +115,7 @@ setInterval(() => {
 
 // ==================== THREAT IMPACT SOUND ENGINE (DISABLED) ====================
 // Synthesized collision/alarm sounds using Web Audio API -- no external files
-/* --- Threat sounds commented out ---
+/* --- Threat sounds commented out ---*/
 function playThreatImpact(severity) {
     try {
         const ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -225,4 +225,3 @@ function playThreatImpact(severity) {
         }
     } catch (e) { }
 }
-*/
